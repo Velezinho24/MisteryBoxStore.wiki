@@ -6,7 +6,7 @@ MisteryBoxStore is a virtual store developed in Django that allows users to expl
 
 * Santiago Vélez Blandón.
 * Santiago Palacio Garcia.
-* Alberto Cervantes Forero.
+* Alberto Daniel Cervantes Forero.
 
 ## Deliverable:
 
