@@ -1,6 +1,6 @@
 # Welcome to the MisteryBoxStore wiki!
 
-
+MisteryBoxStore is a virtual store developed in Django that allows users to explore and purchase products from different categories, such as technology, fashion, snacks, and collectibles. Its unique selling point is the option to buy mystery boxes, where the contents are a surprise and vary within each category, generating excitement and a more dynamic and entertaining shopping experience. In addition to the boxes, users can also purchase products in the traditional way, thus integrating the best of a conventional online store with an innovative and unique offering in the market.
 
 ## Team members:
 
