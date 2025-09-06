@@ -1,4 +1,6 @@
-1. Rules for routes (urls.py)
+The programming rules we are going to use are as follows:
+
+### 1. Rules for routes (urls.py)
 
 * Every route must be associated with a valid and documented view.
 
@@ -8,7 +10,7 @@
 
 * Whenever possible, routes should be named using the name attribute to facilitate reuse in templates and redirects.
 
-2. Rules for views (views.py)
+### 2. Rules for views (views.py)
 
 * All views must extend, where appropriate, Django's generic classes (e.g., ListView, DetailView, CreateView) to encourage code reuse.
 
@@ -16,7 +18,7 @@
 
 * Business logic should not be included in views; their main function is to coordinate models and templates.
 
-3. Rules for models (models.py)
+### 3. Rules for models (models.py)
 
 * Each model should clearly represent an entity from the project domain.
 
@@ -28,7 +30,7 @@
 
 * Models must not contain presentation logic; only logic related to the data structure or methods that act directly on them.
 
-4. Rules for templates
+### 4. Rules for templates
 
 * All templates must be written in valid HTML.
 
@@ -38,7 +40,7 @@
 
 * Complex logic within templates should be avoided (e.g., excessive nested loops or extensive conditionals).
 
-5. Rules for forms
+### 5. Rules for forms
 
 * Whenever possible, forms should be implemented using forms.py instead of writing them directly in the views.
 
@@ -46,7 +48,7 @@
 
 * All forms should display clear error messages to the user.
 
-6. General rules
+### 6. General rules
 
 * All code should follow the PEP8 style guide.
 
