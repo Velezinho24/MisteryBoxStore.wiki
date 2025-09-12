@@ -19,3 +19,10 @@ https://github.com/Velezinho24/MisteryBoxStore/wiki/Programming-Style-Guide
 ## Programming rules:
 
 https://github.com/Velezinho24/MisteryBoxStore/wiki/Programming-Rules
+
+## Functionalities:
+
+
+
+## Screenshots:
+
