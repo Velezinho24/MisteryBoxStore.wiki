@@ -22,7 +22,7 @@ https://github.com/Velezinho24/MisteryBoxStore/wiki/Programming-Rules
 
 ## Functionalities:
 
-
+https://github.com/Velezinho24/MisteryBoxStore/wiki/Functionalities
 
 ## Screenshots:
 
