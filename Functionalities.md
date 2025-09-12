@@ -28,4 +28,6 @@ The function starts on line 29 of this file.
 
 The application includes an internationalization (i18n) system that allows users to change the interface language according to their preferences. This improves accessibility and user experience, as people from different regions can browse, read product descriptions, and make purchases in the language they feel most comfortable with.
 
+Code:
+
 This functionality is already implemented in Django. You just need to activate it in settings.py, then compile, and this will generate a django.po file in the locale/es/LC_MESSAGES folder. 
