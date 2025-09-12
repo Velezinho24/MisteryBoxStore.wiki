@@ -26,3 +26,4 @@ https://github.com/Velezinho24/MisteryBoxStore/wiki/Functionalities
 
 ## Screenshots:
 
+https://github.com/Velezinho24/MisteryBoxStore/wiki/Screenshots
